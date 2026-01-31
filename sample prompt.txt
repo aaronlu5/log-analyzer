@@ -1,0 +1,46 @@
+npx -y @modelcontextprotocol/inspector node E:\AI\repos\AI\log-analyzer\mcp_server\LogsMcpServer\build\index.js
+
+
+
+Please analyze the log files in the directory: E:\AI\repos\AI\log-analyzer\mcp_server\logs
+
+IMPORTANT: Use minimal context tokens throughout this analysis. Be efficient and concise.
+
+Follow these steps:
+
+1. First, use the "list-log-files" tool to discover all log files in the directory:
+   - directory: "E:\AI\repos\AI\log-analyzer\mcp_server\logs"
+   - fileExtensions: [".log", ".txt"]
+
+2. Then, for each log file found, use the "filter-log-entries" tool to retrieve relevant log entries:
+   Filters to apply:
+   - startDate: "2026-01-26T06:43:56.391"
+   - endDate: "2026-01-26T07:43:56.391"
+   - keywords: ["705ee05d-2093-4024-8d71-ecdad0cea155","d52c2c15-26d3-4a15-86fb-3b4c683ef45d"]
+     (searching for: Lead ID: 705ee05d-2093-4024-8d71-ecdad0cea155, Teacher ID: d52c2c15-26d3-4a15-86fb-3b4c683ef45d)
+   - maxResults: Start with 20-50 entries per file
+
+   Token efficiency guidelines:
+   - Start with a small sample (20-50 entries). Only request more if the sample is insufficient
+   - If no log levels specified, prioritize ERR and WRN entries first
+   - For large log files, analyze the most recent entries first
+
+3. Provide a concise analysis with:
+   - Summary: Total entries found, time range covered, key metrics
+   - Critical findings: Errors and warnings (with timestamps and brief descriptions)
+   - Timeline: Only the most significant events
+   - Patterns: Any recurring issues or notable trends
+   - Recommendation: Whether more detailed analysis is needed
+
+Format your response concisely. Do not repeat full log entries unless specifically relevant. Use summaries and bullet points.
+
+
+
+
+
+
+
+
+Please analyze the logs in the directory: E:\AI\repos\AI\log-analyzer\mcp_server\logs, and tell me what happened to Lead ID 705ee05d-2093-4024-8d71-ecdad0cea155 with Teacher ID d52c2c15-26d3-4a15-86fb-3b4c683ef45d on the date 2026-01-26.
+
+use the "list-log-files" tool to discover all log files in the directory, and use the "filter-log-entries" tool to retrieve relevant log entries.

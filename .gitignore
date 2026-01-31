@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Build artifacts
+dist/
+build/
+# You should add the directory specified in your tsconfig.json's 'outDir'
+# e.g., if you have "outDir": "./lib", add:
+# lib/
+
+# TypeScript cache
+.tscache
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE/Editor files
+.idea/
+.vscode/
+# Uncomment if you want to ignore all VS Code files, but often useful to keep tasks/settings templates
+# .vscode/*
+!**/.vscode/tasks.json
+!**/.vscode/settings.template.json
+!**/.vscode/launch.template.json
+!**/.vscode/extensions.json
+*.swp
+.DS_Store
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.eslintcache
